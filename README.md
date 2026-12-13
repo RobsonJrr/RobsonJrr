@@ -8,10 +8,10 @@
 
 ### 🚀 Sobre mim
 
-🎓 Cursando Engenharia de Software na Estácio (previsão de conclusão: dez/2030)
-💻 Foco em desenvolvimento web, desenvolvimento de sistemas, banco de dados e desenvolvimento mobile (Android)
-🛠️ Experiência com suporte técnico, resolução de problemas, organização de processos e análise de qualidade (QA) em atendimento técnico
-📈 Em busca de uma oportunidade na área de tecnologia para evoluir como desenvolvedor e contribuir com projetos reais
+- 🎓 Cursando Engenharia de Software na Estácio (previsão de conclusão: dez/2030)
+- 💻 Foco em desenvolvimento web, desenvolvimento de sistemas, banco de dados e desenvolvimento mobile (Android)
+- 🛠️ Experiência com suporte técnico, resolução de problemas, organização de processos e análise de qualidade (QA) em atendimento técnico
+- 📈 Em busca de uma oportunidade na área de tecnologia para evoluir como desenvolvedor e contribuir com projetos reais
 
 ---
 
