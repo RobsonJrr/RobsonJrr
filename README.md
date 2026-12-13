@@ -35,8 +35,8 @@
 ---
 
 ### 📫 Como me encontrar
-✉️ E-mail: robsonsiqueira78@gmail.com
-💼 LinkedIn: linkedin.com/in/robsonsiq
+- ✉️ E-mail: robsonsiqueira78@gmail.com
+- 💼 LinkedIn: linkedin.com/in/robsonsiq
 
 ---
 
